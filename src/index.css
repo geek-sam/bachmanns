@@ -1,0 +1,412 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import "tailwindcss";
+
+:root {
+  /* ========================================
+     1. COLOR PALETTE
+  ======================================== */
+
+  --color-primary: #742d3b;
+  --color-primary-dark: #4b2028;
+  --color-primary-light: #925361;
+
+  --color-background: #e9ddc5;
+  --color-background-light: #f0e5d1;
+  --color-background-dark: #dccbb0;
+
+  --color-text-primary: #241a16;
+  --color-text-secondary: #796b5a;
+  --color-text-light: #fff9ef;
+
+  --color-white: #fff9ef;
+  --color-black: #1a1411;
+
+  --color-border: #b8a88f;
+  --color-border-light: rgba(36, 26, 22, 0.15);
+
+  /* ========================================
+     2. TYPOGRAPHY
+  ======================================== */
+
+  --font-display: "Playfair Display", serif;
+  --font-body: "Raleway", sans-serif;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  --text-xs: 0.625rem;
+  --text-sm: 0.75rem;
+  --text-md: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 3rem;
+  --text-4xl: 4rem;
+  --text-5xl: 5rem;
+  --text-6xl: 7rem;
+
+  --leading-tight: 0.95;
+  --leading-heading: 1.05;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.75;
+
+  --tracking-tight: -0.04em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.08em;
+
+  /* ========================================
+     3. SPACING
+  ======================================== */
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+  --space-40: 10rem;
+
+  /* ========================================
+     4. LAYOUT
+  ======================================== */
+
+  --container-width: 1440px;
+  --container-padding: clamp(20px, 4vw, 64px);
+
+  --section-spacing: clamp(88px, 12vw, 180px);
+
+  --grid-gap: 16px;
+  --grid-gap-lg: 24px;
+
+  /* ========================================
+     5. BORDERS & RADIUS
+  ======================================== */
+
+  --border-width: 1px;
+  --border-style: 1px solid var(--color-border);
+
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* ========================================
+     6. SHADOWS
+  ======================================== */
+
+  --shadow-soft: 0 4px 20px rgba(36, 26, 22, 0.06);
+  --shadow-medium: 0 8px 30px rgba(36, 26, 22, 0.12);
+
+  /* ========================================
+     7. TRANSITIONS & ANIMATIONS
+  ======================================== */
+
+  --ease-default: ease;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --transition-fast: 180ms var(--ease-default);
+  --transition-normal: 350ms var(--ease-editorial);
+  --transition-slow: 650ms var(--ease-editorial);
+
+  /* ========================================
+     8. IMAGE TREATMENT
+  ======================================== */
+
+  --image-overlay: rgba(26, 20, 17, 0.4);
+  --image-overlay-dark: rgba(26, 20, 17, 0.6);
+
+  --image-ratio-hero: 16 / 9;
+  --image-ratio-card: 4 / 3;
+  --image-ratio-gallery: 3 / 4;
+
+  /* ========================================
+     9. Z-INDEX
+  ======================================== */
+
+  --z-base: 1;
+  --z-dropdown: 10;
+  --z-sticky: 20;
+  --z-overlay: 30;
+  --z-modal: 40;
+  --z-navigation: 50;
+}
+
+/* ========================================
+   RESPONSIVE VARIABLES
+======================================== */
+
+@media (max-width: 768px) {
+  :root {
+    --container-padding: 16px;
+    --section-spacing: 88px;
+
+    --text-3xl: 2.25rem;
+    --text-4xl: 2.75rem;
+    --text-5xl: 3.5rem;
+    --text-6xl: 4.5rem;
+
+    --grid-gap: 12px;
+    --grid-gap-lg: 16px;
+  }
+}
+
+/* ========================================
+   TAILWIND V4 THEME
+   Maps existing CSS variables to utilities
+======================================== */
+
+@theme inline {
+  /* COLORS */
+  --color-primary: var(--color-primary);
+  --color-primary-dark: var(--color-primary-dark);
+  --color-primary-light: var(--color-primary-light);
+
+  --color-background: var(--color-background);
+  --color-background-light: var(--color-background-light);
+  --color-background-dark: var(--color-background-dark);
+
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-light: var(--color-text-light);
+
+  --color-white: var(--color-white);
+  --color-black: var(--color-black);
+
+  --color-border: var(--color-border);
+  --color-border-light: var(--color-border-light);
+
+  /* TYPOGRAPHY */
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+
+  --font-weight-regular: var(--font-weight-regular);
+  --font-weight-medium: var(--font-weight-medium);
+  --font-weight-semibold: var(--font-weight-semibold);
+  --font-weight-bold: var(--font-weight-bold);
+  --font-weight-extrabold: var(--font-weight-extrabold);
+
+  --text-xs: var(--text-xs);
+  --text-sm: var(--text-sm);
+  --text-md: var(--text-md);
+  --text-base: var(--text-base);
+  --text-lg: var(--text-lg);
+  --text-xl: var(--text-xl);
+  --text-2xl: var(--text-2xl);
+  --text-3xl: var(--text-3xl);
+  --text-4xl: var(--text-4xl);
+  --text-5xl: var(--text-5xl);
+  --text-6xl: var(--text-6xl);
+
+  --leading-tight: var(--leading-tight);
+  --leading-heading: var(--leading-heading);
+  --leading-normal: var(--leading-normal);
+  --leading-relaxed: var(--leading-relaxed);
+
+  --tracking-tight: var(--tracking-tight);
+  --tracking-normal: var(--tracking-normal);
+  --tracking-wide: var(--tracking-wide);
+
+  /* SPACING */
+  --spacing-1: var(--space-1);
+  --spacing-2: var(--space-2);
+  --spacing-3: var(--space-3);
+  --spacing-4: var(--space-4);
+  --spacing-5: var(--space-5);
+  --spacing-6: var(--space-6);
+  --spacing-8: var(--space-8);
+  --spacing-10: var(--space-10);
+  --spacing-12: var(--space-12);
+  --spacing-16: var(--space-16);
+  --spacing-20: var(--space-20);
+  --spacing-24: var(--space-24);
+  --spacing-32: var(--space-32);
+  --spacing-40: var(--space-40);
+
+  /* LAYOUT */
+  --container-content: var(--container-width);
+
+  /* BORDER RADIUS */
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-full: var(--radius-full);
+
+  /* SHADOWS */
+  --shadow-soft: var(--shadow-soft);
+  --shadow-medium: var(--shadow-medium);
+
+  /* TRANSITIONS */
+  --ease-default: var(--ease-default);
+  --ease-editorial: var(--ease-editorial);
+}
+
+/* ========================================
+   GLOBAL TYPOGRAPHY TO MATCH SITE
+======================================== */
+
+/* body,
+html {
+  font-family: "Raleway", sans-serif;
+  background: var(--color-background);
+  color: var(--color-text-primary);
+} */
+
+/* Heading accent font */
+/* h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+} */
+
+/* ========================================
+   GALLERY — INFINITE MARQUEE
+======================================== */
+
+.gallery-marquee {
+  overflow: hidden;
+  width: 100%;
+}
+
+.gallery-track {
+  animation: gallery-marquee-scroll 45s linear infinite;
+  will-change: transform;
+}
+
+/* Pause when hovering over the gallery */
+.gallery-marquee:hover .gallery-track {
+  animation-play-state: paused;
+}
+
+/* Seamless horizontal loop */
+@keyframes gallery-marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .gallery-track {
+    animation: none;
+    transform: none;
+  }
+}
+
+/* ========================================
+   TESTIMONIALS — INFINITE MARQUEE
+======================================== */
+
+.testimonial-marquee {
+  width: 100%;
+  overflow: hidden;
+}
+
+.testimonial-track {
+  width: max-content;
+  animation: testimonial-marquee-scroll 42s linear infinite;
+  will-change: transform;
+}
+
+.testimonial-marquee:hover .testimonial-track {
+  animation-play-state: paused;
+}
+
+@keyframes testimonial-marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-track {
+    animation: none;
+    transform: none;
+  }
+}
+
+/* ========================================
+   FOOTER — BRAND MARQUEE
+======================================== */
+
+.footer-marquee {
+  width: 100%;
+  overflow: hidden;
+}
+
+.footer-marquee-track {
+  animation: footer-marquee-scroll 35s linear infinite;
+  will-change: transform;
+}
+
+/* OUTLINED BRAND TYPOGRAPHY */
+
+.footer-marquee-text {
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--color-text-light);
+  paint-order: stroke fill;
+}
+
+/* INFINITE LOOP */
+
+@keyframes footer-marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* PAUSE ON HOVER */
+
+.footer-marquee:hover .footer-marquee-track {
+  animation-play-state: paused;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .footer-marquee-track {
+    animation-duration: 28s;
+  }
+
+  .footer-marquee-text {
+    -webkit-text-stroke-width: 1px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-marquee-track {
+    animation: none;
+    transform: none;
+  }
+}
