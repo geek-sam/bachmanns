@@ -1,6 +1,5 @@
 import About from "../components/sections/home/About";
 import CafeExperience from "../components/sections/home/CafeExperience";
-import CTA from "../components/sections/home/CTA";
 import Gallery from "../components/sections/home/Gallery";
 import Hero from "../components/sections/home/Hero";
 import Menu from "../components/sections/home/Menu";

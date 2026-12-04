@@ -359,17 +359,17 @@ export default function MenuCatalog() {
 
                     {/* NAME AND PRICE */}
                     <div className="mt-2 flex items-baseline justify-between gap-2">
-                      <h3 className="min-w-0 font-display text-md font-bold leading-tight text-[var(--color-text-primary)] md:text-lg">
+                      <h3 className="min-w-0 font-display text-md font-bold leading-tight mt-2 text-[var(--color-text-primary)] md:text-lg">
                         {item.name}
                       </h3>
 
-                      <span className="shrink-0 font-body text-[10px] font-bold text-[var(--color-primary)] md:text-md">
+                      <span className="shrink-0 text-sm font-bold text-[var(--color-primary)] md:text-md">
                         {item.price}
                       </span>
                     </div>
 
                     {/* DESCRIPTION */}
-                    <p className="mt-1 font-[var(--font-body)] text-[10px] leading-[1.45] text-[var(--color-text-secondary)] md:text-md">
+                    <p className="mt-1 font-body text-sm leading-[1.45] text-[var(--color-text-secondary)] md:text-md">
                       {item.description}
                     </p>
                   </article>
