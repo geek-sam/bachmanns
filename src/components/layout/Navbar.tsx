@@ -74,7 +74,7 @@ export default function Navbar({
             onClick={closeMenu}
             className="relative z-[52] font-display text-lg font-extrabold uppercase tracking-tight"
           >
-            HOUSE OF BREW
+            Bachmanns
           </a>
 
           <div className="flex gap-4 ">

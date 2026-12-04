@@ -103,7 +103,7 @@ export default function Menu({ menuHref = "/menu" }: MenuProps) {
               Top Dishes
             </span>
 
-            <h2 className="font-display text-[clamp(2.5rem,4vw,4rem)] font-extrabold uppercase leading-[0.9] tracking-[var(--tracking-tight)] text-text-primary">
+            <h2 className="font-display font-semibold text-[clamp(2.5rem,4vw,2.75rem)] uppercase leading-[0.9] tracking-tight md:text-[clamp(2rem,3vw,4rem)] text-text-primary">
               From Our Menu
             </h2>
           </div>

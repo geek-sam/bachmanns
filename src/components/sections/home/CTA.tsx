@@ -6,7 +6,7 @@ interface CTAProps {
 }
 
 export default function CTA({
-  backgroundImage = "/images/cta-cafe.jpg",
+  backgroundImage = "/images/cta-cafe.png",
   reservationHref = "#contact",
 }: CTAProps) {
   const shouldReduceMotion = useReducedMotion();
@@ -60,11 +60,11 @@ export default function CTA({
           }}
           className="mb-5 font-[var(--font-body)] text-[var(--text-xs)] uppercase tracking-[var(--tracking-wide)] text-[var(--color-text-light)]"
         >
-          Good food. Good coffee. Good company.
+          Save your seat
         </motion.span>
 
         {/* HEADLINE */}
-        <div className="overflow-hidden">
+        {/* <div className="overflow-hidden">
           <motion.h2
             initial={
               shouldReduceMotion
@@ -82,7 +82,14 @@ export default function CTA({
           >
             Your Table Is Waiting.
           </motion.h2>
-        </div>
+        </div> */}
+
+        <h2 className="mt-2 font-display text-[clamp(2.25rem,9vw,2.75rem)] uppercase leading-[0.95] tracking-tight md:text-[clamp(2rem,3vw,4rem)]">
+          Your table is waiting
+        </h2>
+        <p className="mt-4 mb-5 max-w-xs text-xs leading-relaxed text-ink/60 md:max-w-[26vw] md:min-w-[15rem] md:text-[clamp(13px,0.7vw,16px)]">
+          Make your next coffee, brunch, or lunch break at Bachmann's.
+        </p>
 
         {/* RESERVATION BUTTON */}
         <motion.a

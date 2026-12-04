@@ -82,7 +82,7 @@ export default function Gallery({ images = defaultImages }: GalleryProps) {
                   alt={image.alt}
                   loading="lazy"
                   draggable={false}
-                  className="h-full w-full object-cover transition-transform duration-700 ease-[var(--ease-editorial)] hover:scale-105"
+                  className="h-full w-full rounded-xl object-cover transition-transform duration-700 ease-[var(--ease-editorial)] hover:scale-105"
                 />
               </div>
             ))}
@@ -103,7 +103,7 @@ export default function Gallery({ images = defaultImages }: GalleryProps) {
                   alt=""
                   loading="lazy"
                   draggable={false}
-                  className="h-full w-full object-cover"
+                  className="h-full w-full rounded-xl object-cover"
                 />
               </div>
             ))}

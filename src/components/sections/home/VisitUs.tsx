@@ -6,144 +6,192 @@ interface VisitUsProps {
 }
 
 export default function VisitUs({
-  leftImage = "/images/visit-left.jpg",
-  centerImage = "/images/visit-center.jpg",
-  rightImage = "/images/visit-right.jpg",
+  leftImage = "/images/about-2.png",
+  centerImage = "/images/visit-center.png",
+  rightImage = "/images/visit-right.png",
   mapHref = "https://www.google.com/maps/search/?api=1&query=18+Corner+Lane+Old+Town+New+York+NY+10001",
 }: VisitUsProps) {
   return (
     <section
       id="contact"
-      className="w-full bg-[var(--color-background)] py-[var(--section-spacing)]"
+      className="w-full overflow-hidden bg-[var(--color-background)] px-[var(--container-padding)] py-[var(--space-16)] md:py-[var(--space-20)]"
     >
-      <div className="mx-auto max-w-[var(--container-width)] px-[var(--container-padding)]">
+      <div className="mx-auto w-full max-w-[1800px]">
         {/* SECTION HEADING */}
-        <div className="mb-10 text-center md:mb-12">
-          <h2 className="font-[var(--font-display)] text-[clamp(2.2rem,4vw,4rem)] font-extrabold uppercase leading-[0.9] tracking-[var(--tracking-tight)] text-[var(--color-text-primary)]">
-            Come By for a Coffee
-            <br />
-            Stay for a While
-          </h2>
-        </div>
+        <header className="mb-10 text-center md:mb-12">
+          <span className="mb-3 block font-body text-[var(--text-xs)] font-medium tracking-[var(--tracking-wide)] text-[var(--color-primary)]">
+            Come Visit Us
+          </span>
 
-        {/* EDITORIAL COLLAGE */}
-        <div className="grid grid-cols-1 gap-[var(--grid-gap)] md:grid-cols-12 md:gap-[var(--grid-gap-lg)]">
-          {/* LEFT LARGE IMAGE */}
-          <div className="overflow-hidden md:col-span-3 md:row-span-2">
+          <h2 className="font-display text-[clamp(2.25rem,9vw,2.75rem)] font-semibold uppercase leading-[0.95] tracking-tight md:text-[clamp(2rem,3vw,4rem)]">
+            Come By for a Coffee.
+            <br />
+            Stay for a While.
+          </h2>
+        </header>
+
+        {/* ASYMMETRIC IMAGE GRID */}
+        <div className="grid grid-cols-1 gap-[var(--grid-gap)] md:grid-cols-12 md:grid-rows-[clamp(190px,14vw,256px)_clamp(190px,14vw,256px)] md:gap-[var(--grid-gap)] lg:gap-[var(--grid-gap-lg)]">
+          {/* LEFT IMAGE — SPANS TWO ROWS */}
+          <div className="group relative overflow-hidden md:col-span-3 md:row-span-2">
             <img
               src={leftImage}
-              alt="Coffee and freshly baked pastries at House of Brew"
+              alt="Coffee and freshly baked croissant at House of Brew"
               loading="lazy"
-              className="h-full min-h-[280px] w-full object-cover transition-transform duration-700 ease-[var(--ease-editorial)] hover:scale-105 md:min-h-0"
+              className="h-full min-h-[380px] w-full object-cover transition-transform duration-700 ease-[var(--ease-editorial)] group-hover:scale-105 md:min-h-0"
             />
           </div>
 
           {/* CENTER TOP IMAGE */}
-          <div className="overflow-hidden md:col-span-6">
+          <div className="group relative overflow-hidden md:col-span-6">
             <img
               src={centerImage}
-              alt="Warm and inviting House of Brew interior"
+              alt="House of Brew coffee counter and cafe interior"
               loading="lazy"
-              className="aspect-[16/7] w-full object-cover transition-transform duration-700 ease-[var(--ease-editorial)] hover:scale-105"
+              className="h-full min-h-[210px] w-full object-cover transition-transform duration-700 ease-[var(--ease-editorial)] group-hover:scale-105 md:min-h-0"
             />
           </div>
 
-          {/* RIGHT TOP INFORMATION */}
-          <div className="flex min-h-[180px] flex-col justify-center border-y border-[var(--color-primary)] px-5 py-6 md:col-span-3 md:min-h-0 md:px-6">
-            <span className="mb-5 font-[var(--font-body)] text-[var(--text-xs)] uppercase tracking-[var(--tracking-wide)] text-[var(--color-primary)]">
-              Find Your Way Here
-            </span>
+          {/* OPENING HOURS */}
+          <div className="relative flex min-h-[210px] flex-col justify-between overflow-hidden border border-[var(--color-primary)] p-5 md:col-span-3 md:min-h-0 md:p-5 lg:p-6">
+            <div className="relative z-10">
+              <span className="mb-5 block font-[var(--font-body)] text-[var(--text-xs)] font-medium tracking-[var(--tracking-wide)] text-[var(--color-primary)]">
+                Opening Hours
+              </span>
 
-            <div className="mb-5">
-              <h3 className="mb-2 font-[var(--font-display)] text-lg font-bold uppercase text-[var(--color-primary)]">
-                Visit Us
-              </h3>
+              <div className="space-y-6 font-[var(--font-display)] text-sm font-bold uppercase leading-tight text-[var(--color-primary)] md:text-base">
+                <div>
+                  <p>MON–FRI</p>
+                  <p>7:30 AM – 9:00 PM</p>
+                </div>
 
-              <p className="font-[var(--font-body)] text-xs leading-relaxed text-[var(--color-text-secondary)]">
+                <div>
+                  <p>SAT–SUN</p>
+                  <p>8:30 AM – 8:00 PM</p>
+                </div>
+              </div>
+            </div>
+
+            {/* DECORATIVE COFFEE ILLUSTRATION */}
+            <svg
+              viewBox="0 0 190 115"
+              fill="none"
+              className="absolute bottom-2 right-2 w-[38%] max-w-[155px] text-[var(--color-primary)]"
+              aria-hidden="true"
+            >
+              <g
+                stroke="currentColor"
+                strokeWidth="2.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                {/* CUP */}
+                <path d="M87 53 C88 76 97 85 119 85 C141 85 150 76 151 53 Z" />
+                <path d="M151 59 C175 48 182 76 154 76" />
+                <path d="M81 88 C102 97 139 98 160 88" />
+                <path d="M95 52 C108 45 134 45 147 52" />
+
+                {/* COFFEE */}
+                <path d="M103 56 C115 50 131 50 141 56" />
+
+                {/* STEAM */}
+                <path d="M119 39 C106 30 133 25 120 14" />
+                <path d="M137 38 C150 28 129 23 140 10" />
+                <path d="M108 34 C98 28 110 20 107 15" />
+
+                {/* CROISSANT */}
+                <path d="M9 79 C16 59 33 51 49 56 C59 43 77 49 81 63 C94 66 94 81 82 89 C64 101 25 101 9 79 Z" />
+                <path d="M24 77 C30 65 38 59 49 56" />
+                <path d="M39 87 C45 73 54 62 65 58" />
+                <path d="M56 92 C62 80 71 70 82 67" />
+                <path d="M14 72 C26 78 34 87 39 94" />
+
+                {/* SMALL DECORATIVE MARKS */}
+                <path d="M166 17 L174 9" />
+                <path d="M176 31 L186 27" />
+                <path d="M166 43 L173 40" />
+              </g>
+            </svg>
+          </div>
+
+          {/* LOCATION CARD */}
+          <div className="relative flex min-h-[230px] flex-col justify-between overflow-hidden bg-[var(--color-primary)] p-5 text-[var(--color-text-light)] md:col-span-6 md:min-h-0 md:p-5 lg:p-6">
+            {/* MAP ILLUSTRATION */}
+            <svg
+              viewBox="0 0 600 260"
+              preserveAspectRatio="xMidYMid slice"
+              className="pointer-events-none absolute inset-0 h-full w-full opacity-60"
+              fill="none"
+              aria-hidden="true"
+            >
+              <g
+                stroke="var(--color-background)"
+                strokeWidth="2"
+                opacity="0.65"
+              >
+                <path d="M400 -40 L440 80 L420 150 L470 300" />
+                <path d="M440 -30 L480 75 L460 155 L510 290" />
+                <path d="M480 -30 L520 70 L500 160 L550 290" />
+                <path d="M520 -30 L560 70 L540 155 L590 280" />
+
+                <path d="M370 20 L600 -35" />
+                <path d="M380 75 L610 20" />
+                <path d="M405 130 L620 75" />
+                <path d="M420 185 L620 130" />
+                <path d="M440 235 L620 180" />
+
+                <path d="M400 -20 C430 55 410 110 435 160 C455 205 435 240 410 290" />
+                <path d="M350 0 L395 130 L370 265" />
+              </g>
+
+              {/* ROAD HIGHLIGHT */}
+              <path
+                d="M390 -20 C420 60 405 115 425 165 C442 210 425 240 400 280"
+                stroke="var(--color-background)"
+                strokeWidth="5"
+                opacity="0.55"
+              />
+
+              {/* MAP PIN */}
+              <path
+                d="M493 125 C493 111 504 101 518 101 C532 101 543 111 543 125 C543 145 518 169 518 169 C518 169 493 145 493 125Z"
+                fill="var(--color-background)"
+              />
+              <circle cx="518" cy="125" r="7" fill="var(--color-primary)" />
+
+              {/* SMALL MAP TREES */}
+              <g stroke="var(--color-background)" strokeWidth="2" opacity="0.7">
+                <path d="M568 54 L568 73 M560 62 L568 54 L576 62" />
+                <path d="M575 205 L575 224 M567 213 L575 205 L583 213" />
+              </g>
+            </svg>
+
+            {/* LOCATION TEXT */}
+            <div className="relative z-10">
+              <span className="mb-4 block font-[var(--font-body)] text-[var(--text-xs)] font-medium tracking-[var(--tracking-wide)]">
+                Find Us Here
+              </span>
+
+              <p className="font-[var(--font-display)] text-sm font-bold leading-tight md:text-base">
                 18 Corner Lane Old Town
                 <br />
                 District New York, NY 10001
               </p>
             </div>
 
-            <div>
-              <h3 className="mb-2 font-[var(--font-display)] text-lg font-bold uppercase text-[var(--color-primary)]">
-                Opening Hours
-              </h3>
-
-              <p className="font-[var(--font-body)] text-xs leading-relaxed text-[var(--color-text-secondary)]">
-                MON–FRI · 7:30 AM – 9:00 PM
-                <br />
-                SAT–SUN · 8:30 AM – 8:00 PM
-              </p>
-            </div>
-          </div>
-
-          {/* CENTER BOTTOM LOCATION CARD */}
-          <div className="relative flex min-h-[230px] flex-col justify-between overflow-hidden bg-[var(--color-primary)] p-6 text-[var(--color-text-light)] md:col-span-6 md:min-h-0 md:p-8">
-            {/* DECORATIVE MAP */}
-            <svg
-              viewBox="0 0 500 230"
-              preserveAspectRatio="xMidYMid slice"
-              className="pointer-events-none absolute inset-0 h-full w-full opacity-25"
-              fill="none"
-              aria-hidden="true"
-            >
-              <g stroke="var(--color-text-light)" strokeWidth="1.5">
-                <path d="M-30 40 L150 100 L240 30 L530 110" />
-                <path d="M-20 130 L120 70 L260 180 L520 90" />
-                <path d="M80 -20 L150 250" />
-                <path d="M200 -20 L270 250" />
-                <path d="M330 -20 L380 250" />
-                <path d="M450 -20 L400 250" />
-                <path d="M-20 190 L520 20" />
-                <path d="M-20 70 L520 220" />
-                <path d="M30 0 L490 230" />
-                <path d="M470 0 L0 230" />
-              </g>
-
-              <circle
-                cx="260"
-                cy="112"
-                r="10"
-                stroke="var(--color-text-light)"
-                strokeWidth="2"
-              />
-              <circle cx="260" cy="112" r="3" fill="var(--color-text-light)" />
-            </svg>
-
+            {/* DIRECTIONS BUTTON */}
             <div className="relative z-10">
-              <span className="font-[var(--font-body)] text-[var(--text-xs)] uppercase tracking-[var(--tracking-wide)] text-[var(--color-text-light)]">
-                Your Neighborhood Cafe
-              </span>
-
-              <h3 className="mt-3 max-w-[350px] font-[var(--font-display)] text-3xl font-bold uppercase leading-[0.95] md:text-4xl">
-                Your Favorite
-                <br />
-                Corner Awaits.
-              </h3>
-            </div>
-
-            <div className="relative z-10 mt-8 flex flex-wrap items-end justify-between gap-4">
-              <div>
-                <p className="font-[var(--font-display)] text-lg font-bold uppercase">
-                  House of Brew
-                </p>
-                <p className="mt-1 font-[var(--font-body)] text-xs opacity-80">
-                  18 Corner Lane Old Town
-                </p>
-              </div>
-
               <a
                 href={mapHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex items-center border border-[var(--color-text-light)] text-[var(--color-text-light)] transition-colors hover:bg-[var(--color-text-light)] hover:text-[var(--color-primary)]"
+                className="group inline-flex items-stretch border border-[var(--color-text-light)] text-[var(--color-text-light)] transition-colors duration-300 hover:bg-[var(--color-background)] hover:text-[var(--color-primary)]"
               >
-                <span className="px-4 py-3 font-[var(--font-display)] text-xs font-bold uppercase">
-                  Get Directions
+                <span className="flex items-center px-3 py-2 font-[var(--font-display)] text-xs font-bold uppercase">
+                  Get a Directions
                 </span>
-                <span className="flex h-full items-center justify-center border-l border-current px-4 text-lg">
+
+                <span className="flex w-10 items-center justify-center border-l border-current text-lg">
                   ↗
                 </span>
               </a>
@@ -151,12 +199,12 @@ export default function VisitUs({
           </div>
 
           {/* RIGHT BOTTOM IMAGE */}
-          <div className="overflow-hidden md:col-span-3">
+          <div className="group relative overflow-hidden md:col-span-3">
             <img
               src={rightImage}
-              alt="House of Brew cafe seating and atmosphere"
+              alt="Warm seating area at House of Brew"
               loading="lazy"
-              className="h-full min-h-[230px] w-full object-cover transition-transform duration-700 ease-[var(--ease-editorial)] hover:scale-105 md:min-h-0"
+              className="h-full min-h-[210px] w-full object-cover transition-transform duration-700 ease-[var(--ease-editorial)] group-hover:scale-105 md:min-h-0"
             />
           </div>
         </div>

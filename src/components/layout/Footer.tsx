@@ -11,8 +11,8 @@ const footerLinks = [
 ];
 
 export default function Footer({
-  address = "18 Corner Lane Old Town, District New York, NY 10001",
-  email = "hello@houseofbrew.com",
+  address = "3rd Floor, Indiqube Icon, near Marathahalli Junction, Doddanekundi, Bengaluru, Karnataka 560037", //update a banglore location
+  email = "hello@bachmanns.com",
 }: FooterProps) {
   return (
     <footer
@@ -27,7 +27,7 @@ export default function Footer({
             href="#home"
             className="font-[var(--font-display)] text-sm font-extrabold uppercase tracking-wide"
           >
-            House of Brew
+            BACHMANNS
           </a>
 
           {/* NAVIGATION */}
@@ -72,20 +72,20 @@ export default function Footer({
           {/* FIRST SET */}
           <div className="flex shrink-0 items-center">
             <span className="footer-marquee-text whitespace-nowrap font-[var(--font-display)] text-[clamp(6rem,19vw,19rem)] font-extrabold uppercase leading-[0.8] tracking-[-0.055em]">
-              HOUSE OF BREW
+              BACHMANNS
             </span>
             <span className="footer-marquee-text mx-8 whitespace-nowrap font-[var(--font-display)] text-[clamp(6rem,19vw,19rem)] font-extrabold uppercase leading-[0.8] tracking-[-0.055em]">
-              HOUSE OF BREW
+              BACHMANNS
             </span>
           </div>
 
           {/* SECOND SET */}
           <div aria-hidden="true" className="flex shrink-0 items-center">
             <span className="footer-marquee-text whitespace-nowrap font-[var(--font-display)] text-[clamp(6rem,19vw,19rem)] font-extrabold uppercase leading-[0.8] tracking-[-0.055em]">
-              HOUSE OF BREW
+              BACHMANNS
             </span>
             <span className="footer-marquee-text mx-8 whitespace-nowrap font-[var(--font-display)] text-[clamp(6rem,19vw,19rem)] font-extrabold uppercase leading-[0.8] tracking-[-0.055em]">
-              HOUSE OF BREW
+              BACHMANNS
             </span>
           </div>
         </div>
@@ -155,9 +155,7 @@ export default function Footer({
 
         {/* COPYRIGHT */}
         <div className="flex flex-col justify-between gap-3 border-t border-[var(--color-text-light)]/25 py-5 font-[var(--font-display)] text-[10px] uppercase tracking-wide opacity-70 sm:flex-row">
-          <p>
-            © {new Date().getFullYear()} House of Brew. All Rights Reserved.
-          </p>
+          <p>© {new Date().getFullYear()} Bachmanns. All Rights Reserved.</p>
 
           <p>Made for Good Food & Brighter Days.</p>
 
