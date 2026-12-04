@@ -11,7 +11,7 @@ const footerLinks = [
 ];
 
 export default function Footer({
-  address = "3rd Floor, Indiqube Icon, near Marathahalli Junction, Doddanekundi, Bengaluru, Karnataka 560037", //update a banglore location
+  address = "Marathahalli Junction, Doddanekundi, Bengaluru, Karnataka 560037",
   email = "hello@bachmanns.com",
 }: FooterProps) {
   return (
@@ -25,13 +25,13 @@ export default function Footer({
           {/* BRAND */}
           <a
             href="#home"
-            className="font-[var(--font-display)] text-sm font-extrabold uppercase tracking-wide"
+            className="font-brand text-base font-regular tracking-wide"
           >
             BACHMANNS
           </a>
 
           {/* NAVIGATION */}
-          <nav className="flex flex-wrap gap-x-6 gap-y-3 font-[var(--font-display)] text-xs font-semibold uppercase tracking-wide">
+          <nav className="flex flex-wrap gap-x-6 gap-y-3 font-[var(--font-display)] text-sm font-semibold uppercase tracking-wide">
             {footerLinks.map((link) => (
               <a
                 key={link.label}
@@ -44,14 +44,14 @@ export default function Footer({
           </nav>
 
           {/* SOCIAL LINKS */}
-          <div className="flex gap-5 font-[var(--font-display)] text-xs font-semibold uppercase tracking-wide">
+          <div className="flex gap-5 font-[var(--font-display)] text-sm font-semibold uppercase tracking-wide">
             <a
               href="https://instagram.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="transition-opacity hover:opacity-60"
             >
-              Instagram ↗
+              Instagram
             </a>
 
             <a
@@ -60,7 +60,7 @@ export default function Footer({
               rel="noopener noreferrer"
               className="transition-opacity hover:opacity-60"
             >
-              Facebook ↗
+              Facebook
             </a>
           </div>
         </div>
@@ -71,21 +71,21 @@ export default function Footer({
         <div className="footer-marquee-track flex w-max shrink-0 items-center">
           {/* FIRST SET */}
           <div className="flex shrink-0 items-center">
-            <span className="footer-marquee-text whitespace-nowrap font-[var(--font-display)] text-[clamp(6rem,19vw,19rem)] font-extrabold uppercase leading-[0.8] tracking-[-0.055em]">
-              BACHMANNS
+            <span className="footer-marquee-text whitespace-nowrap font-brand text-[clamp(6rem,19vw,19rem)] font-regular uppercase leading-[0.8] tracking-[-0.055em]">
+              BACHMANNS{" "}
             </span>
-            <span className="footer-marquee-text mx-8 whitespace-nowrap font-[var(--font-display)] text-[clamp(6rem,19vw,19rem)] font-extrabold uppercase leading-[0.8] tracking-[-0.055em]">
-              BACHMANNS
+            <span className="footer-marquee-text mx-8 whitespace-nowrap font-brand text-[clamp(6rem,19vw,19rem)] font-regular uppercase leading-[0.8] tracking-[-0.055em]">
+              BACHMANNS{" "}
             </span>
           </div>
 
           {/* SECOND SET */}
           <div aria-hidden="true" className="flex shrink-0 items-center">
-            <span className="footer-marquee-text whitespace-nowrap font-[var(--font-display)] text-[clamp(6rem,19vw,19rem)] font-extrabold uppercase leading-[0.8] tracking-[-0.055em]">
-              BACHMANNS
+            <span className="footer-marquee-text whitespace-nowrap font-brand text-[clamp(6rem,19vw,19rem)] font-regular uppercase leading-[0.8] tracking-[-0.055em]">
+              BACHMANNS{" "}
             </span>
-            <span className="footer-marquee-text mx-8 whitespace-nowrap font-[var(--font-display)] text-[clamp(6rem,19vw,19rem)] font-extrabold uppercase leading-[0.8] tracking-[-0.055em]">
-              BACHMANNS
+            <span className="footer-marquee-text mx-8 whitespace-nowrap font-brand text-[clamp(6rem,19vw,19rem)] font-regular uppercase leading-[0.8] tracking-[-0.055em]">
+              BACHMANNS{" "}
             </span>
           </div>
         </div>
@@ -96,22 +96,22 @@ export default function Footer({
         <div className="grid grid-cols-2 gap-8 border-t border-[var(--color-text-light)]/25 py-8 md:grid-cols-4 md:gap-6">
           {/* LOCATION */}
           <div>
-            <span className="mb-3 block font-[var(--font-display)] text-[10px] font-bold uppercase tracking-wide opacity-60">
+            <span className="mb-3 block font-[var(--font-display)] text-sm font-bold uppercase tracking-wide opacity-60">
               Find Us
             </span>
 
-            <p className="max-w-[200px] font-[var(--font-body)] text-xs leading-relaxed">
+            <p className="max-w-[200px] font-[var(--font-body)] text-md leading-relaxed">
               {address}
             </p>
           </div>
 
           {/* OPENING HOURS */}
           <div>
-            <span className="mb-3 block font-[var(--font-display)] text-[10px] font-bold uppercase tracking-wide opacity-60">
+            <span className="mb-3 block font-[var(--font-display)] text-sm font-bold uppercase tracking-wide opacity-60">
               Opening Hours
             </span>
 
-            <p className="font-[var(--font-body)] text-xs leading-relaxed">
+            <p className="font-[var(--font-body)] text-sm leading-relaxed">
               MON–FRI
               <br />
               7:30 AM – 9:00 PM
@@ -125,13 +125,13 @@ export default function Footer({
 
           {/* CONTACT */}
           <div>
-            <span className="mb-3 block font-[var(--font-display)] text-[10px] font-bold uppercase tracking-wide opacity-60">
+            <span className="mb-3 block font-[var(--font-display)] text-sm font-bold uppercase tracking-wide opacity-60">
               Get In Touch
             </span>
 
             <a
               href={`mailto:${email}`}
-              className="break-all font-[var(--font-body)] text-xs transition-opacity hover:opacity-60"
+              className="break-all font-[var(--font-body)] text-md transition-opacity hover:opacity-60"
             >
               {email}
             </a>

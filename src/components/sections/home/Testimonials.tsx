@@ -12,25 +12,25 @@ const defaultTestimonials: Testimonial[] = [
   {
     quote:
       "The first visit has ruined every other cafe for me. I've tried to go elsewhere and I can't.",
-    name: "Mia R.",
+    name: "Rabi T.",
     detail: "A regular guest",
   },
   {
     quote:
       "Beautiful coffee, thoughtful food and an atmosphere that makes you want to stay all afternoon.",
-    name: "Alex M.",
+    name: "Adarsh D.",
     detail: "A regular guest",
   },
   {
     quote:
       "Everything feels considered, from the coffee to the interiors. One of my favourite places.",
-    name: "Sophie L.",
+    name: "Surbhi S.",
     detail: "A regular guest",
   },
   {
     quote:
       "A lovely place to slow down, catch up with friends and enjoy really good coffee.",
-    name: "Daniel K.",
+    name: "Bhavna S.",
     detail: "A regular guest",
   },
 ];

@@ -59,8 +59,8 @@ export default function CafeExperience({ images }: CafeExperienceProps) {
       className="relative isolate h-[260svh] w-full bg-[var(--color-background)]"
     >
       {/* STICKY CENTER HEADING */}
-      <div className="sticky top-0 z-[10] flex flex-col h-[100svh] w-full items-center justify-center px-[var(--container-padding)]">
-        <span className="font-body mb-2 text-[11px] tracking-wide text-brew text-md">
+      <div className="sticky top-[40svh] z-[10] flex flex-col h-[50svh] w-full items-center px-[var(--container-padding)]">
+        <span className="mb-3 font-body text-base font-medium tracking-wide text-brew text-primary">
           Inside the Bachmanns
         </span>
         <h2 className="max-w-[750px] text-center font-semibold font-display text-[clamp(2.25rem,9vw,2.75rem)] uppercase leading-[0.95] tracking-tight md:text-[clamp(2rem,3vw,4rem)]">

@@ -18,7 +18,6 @@ const Homepage: React.FC = () => {
         <Gallery />
         <VisitUs />
         <Testimonials />
-        <CTA />
         {/* Other sections */}
       </main>
     </>

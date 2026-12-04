@@ -17,7 +17,7 @@ import { ArrowUpRight } from "lucide-react";
  *   0.85 -> cards settle in the corners, text fully visible
  * x / y are offsets from the viewport centre (vw / vh).
  */
-const SCROLL_STOPS = [0, 0.25, 0.55, 0.85];
+const SCROLL_STOPS = [0, 0.55, 0.85];
 
 type CardConfig = {
   src: string;
@@ -33,37 +33,37 @@ const CARDS: CardConfig[] = [
   {
     src: "/images/about-1.png",
     alt: "Croissant, latte and a book on a wooden table",
-    x: [-0.6, -9.8, -17, -23],
-    y: [-1, -21, -29, -40],
-    rotate: [-7, -1, -2, -4],
-    scale: [0.85, 1, 1, 1],
+    x: [-0.6, -17, -23],
+    y: [-1, -29, -40],
+    rotate: [-7, -2, -4],
+    scale: [0.85, 1, 1],
     z: 1,
   },
   {
     src: "/images/about-2.png",
     alt: "Burgundy wall, bentwood chair and flowers",
-    x: [0.6, 9.8, 18, 23],
-    y: [-1.5, -21, -29, -40],
-    rotate: [5, 1, 2, 4],
-    scale: [0.85, 1, 1, 1],
+    x: [0.6, 18, 23],
+    y: [-1.5, -29, -40],
+    rotate: [5, 2, 4],
+    scale: [0.85, 1, 1],
     z: 2,
   },
   {
     src: "/images/about-3.png",
     alt: "Iced drinks and a croissant",
-    x: [-0.4, -9.8, -19, -23],
-    y: [1, 22, 20, 22],
-    rotate: [-3, -0.5, -5, -7],
-    scale: [0.85, 1, 1, 1],
+    x: [-0.4, -19, -23],
+    y: [1, 20, 22],
+    rotate: [-3, -5, -7],
+    scale: [0.85, 1, 1],
     z: 3,
   },
   {
     src: "/images/about-4.png",
     alt: "Sunlit cafe interior with an arched doorway",
-    x: [0.5, 9.8, 19, 23],
-    y: [1.5, 22, 20, 22],
-    rotate: [8, 1, 4, 6],
-    scale: [0.85, 1, 1, 1],
+    x: [0.5, 19, 23],
+    y: [1.5, 20, 22],
+    rotate: [8, 4, 6],
+    scale: [0.85, 1, 1],
     z: 4,
   },
 ];
@@ -89,7 +89,7 @@ function AboutText({ className = "" }: { className?: string }) {
     <div
       className={`relative flex flex-col z-20 items-center text-center ${className}`}
     >
-      <span className="font-body text-[11px] tracking-wide text-brew">
+      <span className="mb-2 font-body text-base font-medium tracking-wide text-brew text-primary">
         About us
       </span>
       <h2 className="mt-2 font-display text-[clamp(2.25rem,9vw,2.75rem)] uppercase leading-[0.95] tracking-tight md:text-[clamp(2rem,3vw,4rem)]">
@@ -97,14 +97,14 @@ function AboutText({ className = "" }: { className?: string }) {
         <br />
         behind every cup
       </h2>
-      <p className="mt-4 mb-5 max-w-xs text-xs leading-relaxed text-ink/60 md:max-w-[26vw] md:min-w-[15rem] md:text-[clamp(13px,0.7vw,16px)]">
+      <p className="mt-4 mb-5 max-w-xs text-sm leading-relaxed text-text-primary md:max-w-[26vw] md:min-w-[15rem] md:text-base">
         House of Brew began with a simple love for good coffee. Today, it’s a
         place for fresh brunch, familiar faces, and the little moments that make
         a day better.
       </p>
       <motion.a
         {...reveal(1.25)}
-        className="relative overflow-hidden group inline-flex shrink-0 items-stretch border border-[var(--color-text-light)] text-xs font-bold uppercase tracking-wide transition-colors duration-300 hover:text-background"
+        className="relative overflow-hidden group inline-flex shrink-0 items-stretch border border-primary text-xs font-bold uppercase tracking-wide transition-colors duration-300 hover:text-background"
       >
         <span
           className="flex items-center
@@ -119,7 +119,7 @@ function AboutText({ className = "" }: { className?: string }) {
           Read More
         </span>
 
-        <span className="flex w-11  items-center justify-center border-l border-primary bg-primary text-base text-[var(--color-text-light)] transition-colors group-hover:bg-[var(--color-primary-dark)]">
+        <span className="flex w-11  items-center justify-center border-l border-primary bg-primary text-base text-[var(--color-text-light)] transition-colors group-hover:bg-primary">
           <ArrowUpRight className="group-hover:rotate-45 transition" />
         </span>
         <span
@@ -231,7 +231,7 @@ export default function About() {
       <MobileAbout />
 
       {/* Tablet / desktop: scroll-driven animation */}
-      <div ref={ref} className="relative hidden h-[350vh] md:block">
+      <div ref={ref} className="relative hidden h-[200vh] md:block">
         <div className="sticky top-0 h-screen overflow-hidden">
           {CARDS.map((card) => (
             <Card key={card.src} card={card} progress={progress} />
@@ -239,7 +239,7 @@ export default function About() {
 
           <motion.div
             style={{ opacity: textOpacity, y: textY }}
-            className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center px-6"
+            className="pointer-events-auto absolute inset-0 z-50 flex items-center justify-center px-6"
           >
             <AboutText />
           </motion.div>

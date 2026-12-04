@@ -1,6 +1,7 @@
 import { Outlet } from "react-router-dom";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
+import CTA from "../sections/home/CTA";
 
 const Layout: React.FC = () => {
   return (
@@ -9,6 +10,7 @@ const Layout: React.FC = () => {
       <main>
         <Outlet />
       </main>
+      <CTA />
       <Footer />
     </>
   );

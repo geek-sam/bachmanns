@@ -17,7 +17,7 @@ const menuItems: MenuItem[] = [
   },
   {
     name: "Avocado Toast",
-    description: "Sourdough toast, fresh avocado and cherry tomatoes.",
+    description: "Sourdough toast, fresh avocado",
     price: "₹129.00",
     image: "/images/menu-2.png",
   },
@@ -28,13 +28,14 @@ const menuItems: MenuItem[] = [
     image: "/images/menu-3.png",
   },
   {
-    name: "Pancakes",
-    description: "Fluffy pancakes with fresh berries and maple syrup.",
+    name: "Celebration Cake",
+    description:
+      "Ancient Egypt–themed celebration cake decorated with pyramids.",
     price: "₹120.00",
     image: "/images/menu-4.png",
   },
   {
-    name: "Canelé",
+    name: "Pistachio",
     description: "Golden caramelized crust with a soft vanilla centre.",
     price: "₹49.00",
     image: "/images/menu-5.png",
@@ -99,7 +100,7 @@ export default function Menu({ menuHref = "/menu" }: MenuProps) {
         <div className="mb-8 flex flex-col justify-between gap-5 md:mb-10 md:flex-row md:items-end">
           {/* LEFT HEADING */}
           <div>
-            <span className="mb-2 block font-body text-md uppercase tracking-[var(--tracking-wide)] text-text-secondary">
+            <span className="mb-3 font-body text-base font-medium tracking-wide text-brew text-primary">
               Top Dishes
             </span>
 
@@ -109,7 +110,7 @@ export default function Menu({ menuHref = "/menu" }: MenuProps) {
           </div>
 
           {/* RIGHT DESCRIPTION */}
-          <p className="max-w-[310px] font-[var(--font-body)] text-md leading-relaxed text-[var(--color-text-secondary)] md:text-right md:text-md">
+          <p className="max-w-[300px] font-body text-md leading-relaxed text-text-primary md:text-right md:text-base">
             Freshly brewed coffee, satisfying brunch and little treats for every
             kind of craving.
           </p>
@@ -163,11 +164,11 @@ export default function Menu({ menuHref = "/menu" }: MenuProps) {
         </motion.div>
 
         {/* VIEW FULL MENU */}
-        <div className="mt-10 flex justify-center md:mt-12">
+        <div className="mt-10 relative flex justify-center md:mt-12">
           <motion.a
             {...reveal(1.25)}
             href={menuHref}
-            className="relative overflow-hidden group inline-flex shrink-0 items-stretch border border-[var(--color-text-light)] text-xs font-bold uppercase tracking-wide transition-colors duration-300 hover:text-background"
+            className="relative overflow-hidden group inline-flex shrink-0 items-stretch border border-primary text-xs font-bold uppercase tracking-wide transition-colors duration-300 hover:text-background"
           >
             <span
               className="flex items-center
@@ -182,7 +183,7 @@ export default function Menu({ menuHref = "/menu" }: MenuProps) {
               View Full Menu
             </span>
 
-            <span className="flex w-11  items-center justify-center border-l border-primary bg-primary text-base text-[var(--color-text-light)] transition-colors group-hover:bg-[var(--color-primary-dark)]">
+            <span className="flex w-11  items-center justify-center border-l border-primary bg-primary text-base text-[var(--color-text-light)] transition-colors group-hover:bg-primary">
               <ArrowUpRight className="group-hover:rotate-45 transition" />
             </span>
             <span

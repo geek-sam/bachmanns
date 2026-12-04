@@ -1,5 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
 
+@import url("https://use.typekit.net/ewc0eir.css");
+
 @import "tailwindcss";
 
 :root {
@@ -31,6 +33,7 @@
 
   --font-display: "Playfair Display", serif;
   --font-body: "Raleway", sans-serif;
+  --font-brand: "futura-pt", sans-serif;
 
   --font-weight-regular: 400;
   --font-weight-medium: 500;
@@ -191,6 +194,7 @@
   /* TYPOGRAPHY */
   --font-display: var(--font-display);
   --font-body: var(--font-body);
+  --font-brand: var(--font-brand);
 
   --font-weight-regular: var(--font-weight-regular);
   --font-weight-medium: var(--font-weight-medium);
@@ -408,5 +412,148 @@ h6 {
   .footer-marquee-track {
     animation: none;
     transform: none;
+  }
+}
+
+/* ========================================
+   MENU HERO — BRAND MARQUEE
+======================================== */
+
+.menu-marquee {
+  min-height: 88px;
+  clip-path: polygon(0 17%, 100% 0, 100% 100%, 0 100%);
+}
+
+.menu-marquee-track {
+  min-height: 88px;
+  width: max-content;
+  animation: menu-marquee-scroll 35s linear infinite;
+  will-change: transform;
+}
+
+.menu-marquee:hover .menu-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes menu-marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .menu-marquee,
+  .menu-marquee-track {
+    min-height: 72px;
+  }
+
+  .menu-marquee-track {
+    animation-duration: 28s;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .menu-marquee-track {
+    animation: none;
+    transform: none;
+  }
+}
+
+/* ========================================
+   CONTACT — FORM STYLING
+======================================== */
+
+.contact-form-panel {
+  --scallop-size: 18px;
+  --scallop-spacing: 34px;
+
+  background-image:
+    radial-gradient(
+      circle at 50% 0,
+      var(--color-background) 9px,
+      transparent 9.5px
+    ),
+    radial-gradient(
+      circle at 50% 100%,
+      var(--color-background) 9px,
+      transparent 9.5px
+    );
+
+  background-size:
+    var(--scallop-spacing) 10px,
+    var(--scallop-spacing) 10px;
+
+  background-position:
+    0 0,
+    0 100%;
+
+  background-repeat: repeat-x;
+}
+
+/* FORM INPUTS */
+
+.contact-input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 40px;
+  padding: 9px 10px;
+
+  border: 1px solid rgba(255, 249, 239, 0.4);
+  border-radius: var(--radius-none);
+
+  background: transparent;
+  color: var(--color-text-light);
+
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+
+  outline: none;
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.contact-input::placeholder {
+  color: rgba(255, 249, 239, 0.6);
+}
+
+.contact-input:focus {
+  border-color: var(--color-background);
+  background-color: rgba(255, 249, 239, 0.06);
+}
+
+.contact-input option {
+  background: var(--color-primary);
+  color: var(--color-text-light);
+}
+
+.contact-input::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(1);
+}
+
+/* MAP */
+
+.contact-map iframe {
+  display: block;
+  filter: grayscale(0.6) sepia(0.15);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .contact-form-panel {
+    --scallop-spacing: 30px;
+  }
+
+  .contact-input {
+    font-size: 12px;
   }
 }

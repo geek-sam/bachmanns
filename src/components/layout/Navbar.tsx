@@ -7,19 +7,20 @@ interface NavbarProps {
 }
 
 const navigationLinks = [
-  { label: "Home", href: "#home" },
-  { label: "Menu", href: "#menu" },
-  { label: "About", href: "#about" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "Menu", href: "/menu" },
+  { label: "About", href: "/about" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export default function Navbar({
   menuImageLeft = "/images/about-1.png",
   menuImageRight = "/images/about-2.png",
-  reservationHref = "#contact",
+  reservationHref = "/contact",
 }: NavbarProps) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const isOtherPage = window.location.pathname !== "/";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -62,7 +63,7 @@ export default function Navbar({
         className={`fixed inset-x-0 top-0 z-[60] transition-all duration-500 ${
           isMenuOpen
             ? "bg-transparent text-primary"
-            : isScrolled
+            : isScrolled || isOtherPage
               ? "bg-background text-primary shadowsoft"
               : "bg-transparent text-[var(--color-text-light)]"
         }`}
@@ -70,9 +71,9 @@ export default function Navbar({
         <div className="mx-auto flex h-[72px] w-full items-center justify-between px-[var(--container-padding)]">
           {/* BRAND */}
           <a
-            href="#home"
+            href="/"
             onClick={closeMenu}
-            className="relative z-[52] font-display text-lg font-extrabold uppercase tracking-tight"
+            className="relative z-[52] font-brand text-xl font-[500] uppercase tracking-tight"
           >
             Bachmanns
           </a>

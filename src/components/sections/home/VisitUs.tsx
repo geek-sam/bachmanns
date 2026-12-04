@@ -19,7 +19,7 @@ export default function VisitUs({
       <div className="mx-auto w-full max-w-[1800px]">
         {/* SECTION HEADING */}
         <header className="mb-10 text-center md:mb-12">
-          <span className="mb-3 block font-body text-[var(--text-xs)] font-medium tracking-[var(--tracking-wide)] text-[var(--color-primary)]">
+          <span className="mb-3 block font-body text-[var(--text-xs)] font-medium tracking-[var(--tracking-wide)] text-primary">
             Come Visit Us
           </span>
 
