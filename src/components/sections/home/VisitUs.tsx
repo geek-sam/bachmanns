@@ -173,8 +173,8 @@ export default function VisitUs({
               </span>
 
               <p className="font-[var(--font-display)] text-sm font-bold leading-tight md:text-base">
-                Marathahalli Junction, Doddanekundi,
-                <br /> Bengaluru, Karnataka 560037
+                100 Feet Road, Indiranagar,
+                <br /> Bengaluru, Karnataka
               </p>
             </div>
 

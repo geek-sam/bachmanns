@@ -11,7 +11,7 @@ const footerLinks = [
 ];
 
 export default function Footer({
-  address = "Marathahalli Junction, Doddanekundi, Bengaluru, Karnataka 560037",
+  address = "100 Feet Road, Indiranagar, Bangalore",
   email = "hello@bachmanns.com",
 }: FooterProps) {
   return (
