@@ -21,7 +21,7 @@ export default function Footer({
     >
       {/* TOP NAVIGATION */}
       <div className="mx-auto max-w-[var(--container-width)] px-[var(--container-padding)]">
-        <div className="flex flex-col gap-6 border-b border-[var(--color-text-light)]/25 py-7 md:flex-row md:items-center md:justify-between">
+        <div className="flex flex-col gap-6 pt-7 md:flex-row md:items-center md:justify-between">
           {/* BRAND */}
           <a
             href="#home"
@@ -67,7 +67,7 @@ export default function Footer({
       </div>
 
       {/* OVERSIZED BRAND MARQUEE */}
-      <div className="footer-marquee relative flex w-full overflow-hidden py-8 md:py-12">
+      <div className="footer-marquee relative flex w-full overflow-hidden py-8 md:py-10">
         <div className="footer-marquee-track flex w-max shrink-0 items-center">
           {/* FIRST SET */}
           <div className="flex shrink-0 items-center">
@@ -93,7 +93,7 @@ export default function Footer({
 
       {/* BOTTOM INFORMATION */}
       <div className="mx-auto max-w-[var(--container-width)] px-[var(--container-padding)]">
-        <div className="grid grid-cols-2 gap-8 border-t border-[var(--color-text-light)]/25 py-8 md:grid-cols-4 md:gap-6">
+        <div className="grid grid-cols-2 gap-8 py-8 md:grid-cols-4 md:gap-6">
           {/* LOCATION */}
           <div>
             <span className="mb-3 block font-[var(--font-display)] text-sm font-bold uppercase tracking-wide opacity-60">

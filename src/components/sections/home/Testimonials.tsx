@@ -37,17 +37,17 @@ const defaultTestimonials: Testimonial[] = [
 
 function ReviewCard({ review }: { review: Testimonial }) {
   return (
-    <article className="flex min-h-[190px] w-[290px] shrink-0 flex-col justify-between border border-[var(--color-border)] p-4 md:min-h-[205px] md:w-[360px] md:p-5">
+    <article className="flex min-h-[190px] w-[290px] rounded-sm shrink-0 flex-col justify-between border border-border p-4 md:min-h-[205px] md:w-[360px] md:p-5">
       {/* STARS */}
       <div
-        className="font-[var(--font-body)] text-sm tracking-[0.12em] text-[var(--color-primary)]"
+        className="font-body text-lg tracking-[0.1em] text-primary-dark"
         aria-label="5 out of 5 stars"
       >
         ★★★★★
       </div>
 
       {/* REVIEW */}
-      <p className="my-5 max-w-[310px] font-[var(--font-display)] text-base font-semibold leading-[1.25] text-[var(--color-primary)] md:text-lg">
+      <p className="my-5 max-w-[310px] font-body text-base font-semibold leading-[1.25] text-primary-dark md:text-lg">
         {review.quote}
       </p>
 
@@ -79,7 +79,7 @@ export default function Testimonials({
         {/* SECTION HEADER */}
         <div className="mb-8 flex flex-col justify-between gap-5 md:mb-10 md:flex-row md:items-end">
           <div>
-            <span className="mb-2 block font-[var(--font-body)] text-[var(--text-xs)] uppercase tracking-[var(--tracking-wide)] text-[var(--color-text-secondary)]">
+            <span className="mb-2 block font-body text-base tracking-wide text-primary">
               A little love from our community
             </span>
 
@@ -90,7 +90,7 @@ export default function Testimonials({
             </h2>
           </div>
 
-          <p className="max-w-[300px] font-[var(--font-body)] text-xs leading-relaxed text-[var(--color-text-secondary)] md:text-right md:text-sm">
+          <p className="max-w-[350px] font-body text-sm leading-relaxed text-[var(--color-text-secondary)] md:text-right md:text-md">
             Good coffee brings people together. Here's what our guests have to
             say about their time with us.
           </p>

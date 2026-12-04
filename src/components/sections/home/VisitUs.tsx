@@ -173,9 +173,8 @@ export default function VisitUs({
               </span>
 
               <p className="font-[var(--font-display)] text-sm font-bold leading-tight md:text-base">
-                18 Corner Lane Old Town
-                <br />
-                District New York, NY 10001
+                Marathahalli Junction, Doddanekundi,
+                <br /> Bengaluru, Karnataka 560037
               </p>
             </div>
 
