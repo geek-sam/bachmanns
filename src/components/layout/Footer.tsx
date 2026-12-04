@@ -11,7 +11,7 @@ const footerLinks = [
 ];
 
 export default function Footer({
-  address = "100 Feet Road, Indiranagar, Bangalore",
+  address = "100 Feet Road, Indiranagar, Bangalore, Karnataka",
   email = "hello@bachmanns.com",
 }: FooterProps) {
   return (
@@ -144,7 +144,7 @@ export default function Footer({
             </span>
 
             <a
-              href="#home"
+              href="/"
               aria-label="Back to top"
               className="flex h-11 w-11 items-center justify-center border border-[var(--color-text-light)] text-xl transition-all duration-300 hover:bg-[var(--color-text-light)] hover:text-[var(--color-primary-dark)]"
             >

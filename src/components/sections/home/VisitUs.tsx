@@ -174,7 +174,7 @@ export default function VisitUs({
 
               <p className="font-[var(--font-display)] text-sm font-bold leading-tight md:text-base">
                 100 Feet Road, Indiranagar,
-                <br /> Bengaluru, Karnataka
+                <br /> Benglore, Karnataka
               </p>
             </div>
 
