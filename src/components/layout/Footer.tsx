@@ -112,14 +112,14 @@ export default function Footer({
             </span>
 
             <p className="font-[var(--font-body)] text-sm leading-relaxed">
-              MON–FRI
+              MON – FRI
               <br />
-              7:30 AM – 9:00 PM
+              9:00 AM – 9:00 PM
               <br />
               <br />
-              SAT–SUN
+              SAT – SUN
               <br />
-              8:30 AM – 8:00 PM
+              8:30 AM – 10:00 PM
             </p>
           </div>
 

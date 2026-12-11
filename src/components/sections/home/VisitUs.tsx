@@ -61,13 +61,13 @@ export default function VisitUs({
 
               <div className="space-y-6 font-[var(--font-display)] text-sm font-bold uppercase leading-tight text-[var(--color-primary)] md:text-base">
                 <div>
-                  <p>MON–FRI</p>
-                  <p>7:30 AM – 9:00 PM</p>
+                  <p>MON – FRI</p>
+                  <p>9:00 AM – 9:00 PM</p>
                 </div>
 
                 <div>
-                  <p>SAT–SUN</p>
-                  <p>8:30 AM – 8:00 PM</p>
+                  <p>SAT – SUN</p>
+                  <p>8:30 AM – 10:00 PM</p>
                 </div>
               </div>
             </div>

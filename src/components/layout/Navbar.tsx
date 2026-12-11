@@ -82,13 +82,13 @@ export default function Navbar({
             {/* DESKTOP DETAILS */}
             <div className="hidden items-center gap-8 lg:flex">
               <div className="text-right font-body text-sm uppercase leading-tight">
-                <p className="pb-1">MON–FRI 7:30 AM – 9:00 PM</p>
-                <p>SAT–SUN 8:30 AM – 8:00 PM</p>
+                <p className="pb-1">MON – FRI 9:00 AM – 9:00 PM</p>
+                <p>SAT – SUN 8:30 AM – 10:00 PM</p>
               </div>
 
               <div className="font-body text-sm leading-tight">
-                <p className="pb-1">18 Corner Lane Old Town</p>
-                <p>District New York, NY 10001</p>
+                <p className="pb-1">100 Feet Road, Indiranagar,</p>
+                <p> Bangalore, Karnataka</p>
               </div>
             </div>
 
